@@ -10,7 +10,7 @@ This project detects and maps flooded regions using aerial drone images. The sys
 - NumPy
 - Matplotlib
 - Google Colab
-
+  
 ## Methodology
 1. Upload aerial images of the area before and after flooding.
 2. Convert the images to grayscale.
